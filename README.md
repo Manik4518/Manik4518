@@ -1,88 +1,62 @@
-\<div align="center">
+<div align="center">
 
-# 👋 Hi, I'm Manik Sharma
+# 👋 Hey, I'm Manik Sharma!
 
-### 🔐 Cybersecurity Enthusiast | 💻 B.Tech CSE Student
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=Cybersecurity+Enthusiast;B.Tech+CSE+Student;Python+%26+C%2B%2B+Learner" />
 
-**Exploring Technology • Building Skills • Securing the Digital World**
+### 🔐 Exploring the World of Cybersecurity
 
-\<img src="[https://komarev.com/ghpvc/?username=Manik4518&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Manik4518\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
+[![GitHub](https://img.shields.io/badge/GitHub-Manik4518-black?style=for-the-badge&logo=github)](https://github.com/Manik4518)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/manik-sharma-5b041136a/)
+[![Gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:maniksharma84928@gmail.com)
 
-\</div>
-
----
-
-## 🙋‍♂️ About Me
-
-- 🎓 Pursuing B.Tech in Computer Science and Engineering.
-- 🔐 Interested in Cybersecurity and Network Security.
-- 🐍 Working with Python and C++.
-- 🐧 Learning Linux, Networking and Cybersecurity Fundamentals.
-- 🔎 Exploring OSINT and Phishing Detection.
-- 🚀 Interested in building practical cybersecurity projects.
+</div>
 
 ---
 
-## 🌐 Connect With Me
+## 💫 About Me
 
-\<p align="left"> \<a href="[https://github.com/Manik4518](https://github.com/Manik4518)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/manik-sharma-5b041136a/](https://www.linkedin.com/in/manik-sharma-5b041136a/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="mailto\:maniksharma84928\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \</p>
-
----
-
-## 💻 Languages and Tools
-
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=python,cpp,linux,git,github,vscode](https://skillicons.dev/icons?i=python,cpp,linux,git,github,vscode)"/> \</p>
-
-### 🔐 Areas of Interest
-
-`Cybersecurity` `OSINT` `Network Security` `Ethical Hacking` `Phishing Detection`
+- 🎓 B.Tech Computer Science & Engineering Student
+- 🔐 Interested in Cybersecurity and Network Security
+- 🐍 Python and C++ 
+- 🐧 Exploring Linux and Networking
+- 🚀 Building Python-based security projects
 
 ---
 
-## 🚀 Featured Projects
+## 💻 Tech Stack
 
-### 🔹 PHANTOM OSINT Framework
-
-A Python-based OSINT framework designed for information gathering and security intelligence.
-
-- Domain and IP Analysis
-- DNS Reconnaissance
-- Port Scanning
-- Network Intelligence
-
-🔗 [View Project](https://github.com/Manik4518/PHANTOM-OSINT-Framework)
-
-### 🔹 PHISHING_ATTACK
-
-A Python-based tool for analysing suspicious URLs, domains and IP addresses.
-
-- URL and Domain Analysis
-- DNS Lookup
-- SSL/TLS Verification
-- Redirect Analysis
-- Security Header Inspection
-- Risk Assessment
-
-🔗 [View Project](https://github.com/Manik4518/PHISHING_ATTACK)
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,linux,git,github,vscode" />
+</p>
 
 ---
 
-## 📊 GitHub Statistics
+## 🚀 My Projects
 
-\<div align="center">
-
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Manik4518&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Manik4518\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
-
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Manik4518&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Manik4518\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-
-\</div>
+| Project | Description |
+|---|---|
+| 🔍 [PHANTOM OSINT](https://github.com/Manik4518/PHANTOM-OSINT-Framework) | OSINT, DNS, IP and Network Intelligence |
+| 🛡️ [PHISHING_ATTACK](https://github.com/Manik4518/PHISHING_ATTACK) | Suspicious URL and Phishing Analysis |
 
 ---
 
-\<div align="center">
+## 📊 GitHub Stats
 
-### ⚡ Code • Learn • Explore • Secure
+<div align="center">
 
-**Thanks for visiting my profile!**
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Manik4518&show_icons=true&theme=tokyonight&hide_border=true" />
 
-\</div>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manik4518&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚡ Code | Learn | Explore | Secure
+
+**Thanks for visiting! 💙**
+
+</div>
